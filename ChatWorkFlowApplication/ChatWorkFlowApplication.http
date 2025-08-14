@@ -1,0 +1,6 @@
+@ChatWorkFlowApplication_HostAddress = http://localhost:5022
+
+GET {{ChatWorkFlowApplication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
